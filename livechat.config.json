@@ -1,3 +1,17 @@
 {
-    "id": "3Xf41KsDg"
+    "id": "3Xf41KsDg",
+    "name": "IQ2 Widget",
+    "product": "livechat",
+    "blocks": {
+        "authorization": {
+            "clientId": "11fcfcebea72f7a02737e507f89bf82e",
+            "type": "server_side_app",
+            "redirectUri": "http://localhost"
+        },
+        "repository": {
+            "provider": "github",
+            "name": "robrobrobrobrob123123/iq2-livechat-widget-2294",
+            "branch": "main"
+        }
+    }
 }
